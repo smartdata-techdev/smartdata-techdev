@@ -1,6 +1,6 @@
-# Hi there 👋, I'm Vivek Nath Tiwari
+# Hi there 👋, Welcome to SmartData Techie
 
-### Associate Software Developer Level - 1 | Full Stack Developer | AI/ML | Generative AI | LLM & RAG
+### Software Developer | Full Stack Developer | AI/ML | Generative AI | LLM & RAG
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=VivekNathTiwari09&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
