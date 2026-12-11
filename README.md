@@ -109,9 +109,7 @@ I enjoy taking ideas from concept to implementation, solving complex technical c
 
 ## 💼 Professional Experience
 
-### Associate Software Developer Level-1 | smartData Enterprises
-
-**2025 – Present**
+### Software Developer | smartData Enterprises
 
 - ✅ Developing and maintaining full-stack web applications using modern JavaScript and Python technologies.
 - ✅ Building scalable backend services and RESTful APIs using Node.js, Express.js, and FastAPI.
