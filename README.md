@@ -171,7 +171,7 @@ I'm always interested in connecting with developers, exploring new technologies,
 📫 **Connect with me:**
 
 - 💼 LinkedIn: https://www.linkedin.com/in/vivek-nath-tiwari-a27156262/
-- 🐙 GitHub: [VivekNathTiwari09](https://github.com/VivekNathTiwari09)
+- 🐙 GitHub: [smartdata-techdev](https://github.com/smartdata-techdev)
 - 📧 Email: viveknathtiwari@smartdatainc.net
 
 ---
